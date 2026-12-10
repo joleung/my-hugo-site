@@ -1,5 +1,5 @@
 baseurl = "/"
-languageCode = "en-us"
+locale = "en-us"
 theme = "PaperMod"
 paginate = 5
 
@@ -45,7 +45,7 @@ paginate = 5
 
 [languages]
   [languages.en]
-    languageName = "English"
+    label = "English"
     title = "Terminal"
     subtitle = "A simple, retro theme for Hugo"
     owner = ""
